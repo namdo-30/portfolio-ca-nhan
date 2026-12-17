@@ -1,0 +1,6 @@
+1. Điền nội dung trong index.html (đoạn var P={...}), bỏ ảnh vào assets/, bỏ file PDF/Word cạnh index.html.
+2. Tạo repo mới trên github.com, upload toàn bộ nội dung thư mục này (index.html phải nằm ở gốc repo).
+3. Vào vercel.com, đăng nhập bằng GitHub, chọn Add New > Project, chọn repo vừa tạo.
+4. Framework Preset chọn "Other", để mặc định các mục còn lại, bấm Deploy.
+5. Đặt tên miền: Project Settings > Domains, ví dụ tenban-mssv.vercel.app. Nộp URL này.
+Cách khác: cài Node.js, mở terminal trong thư mục này, chạy: npx vercel --prod
